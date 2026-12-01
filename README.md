@@ -58,7 +58,7 @@ specialties:
 stack:      JavaScript · TypeScript · Java · Python
 backend:    Node.js · Express
 database:   SQLite · Supabase
-currently:  building, learning, shipping
+status:     building, learning, shipping
 ```
 
 </td>
@@ -75,98 +75,50 @@ currently:  building, learning, shipping
 
 <h3>Languages</h3>
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
-<img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" />
-</a>
-<a href="https://www.typescriptlang.org/" title="TypeScript">
-<img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" />
-</a>
-<a href="https://www.python.org/" title="Python">
-<img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" />
-</a>
-<a href="https://www.java.com/" title="Java">
-<img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" />
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
-<img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" />
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
-<img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" />
-</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" /></a>
+<a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" /></a>
+<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" /></a>
+<a href="https://www.java.com/" title="Java"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" /></a>
 
 <br/><br/>
 
 <h3>Frameworks & Libraries</h3>
 
-<a href="https://react.dev/" title="React">
-<img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" />
-</a>
-<a href="https://nextjs.org/" title="Next.js">
-<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" />
-</a>
-<a href="https://astro.build/" title="Astro">
-<img src="https://skillicons.dev/icons?i=astro&theme=dark" width="48" />
-</a>
-<a href="https://nodejs.org/" title="Node.js">
-<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" />
-</a>
-<a href="https://expressjs.com/" title="Express.js">
-<img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" />
-</a>
-<a href="https://tailwindcss.com/" title="Tailwind CSS">
-<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" />
-</a>
+<a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" /></a>
+<a href="https://nextjs.org/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" /></a>
+<a href="https://astro.build/" title="Astro"><img src="https://skillicons.dev/icons?i=astro&theme=dark" width="48" /></a>
+<a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" /></a>
+<a href="https://expressjs.com/" title="Express.js"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" /></a>
+<a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" /></a>
 
 <br/><br/>
 
 <h3>Databases & Cloud</h3>
 
-<a href="https://sqlite.org/" title="SQLite">
-<img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="48" />
-</a>
-<a href="https://supabase.com/" title="Supabase">
-<img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" />
-</a>
-<a href="https://www.cloudflare.com/" title="Cloudflare">
-<img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" />
-</a>
-<a href="https://vercel.com/" title="Vercel">
-<img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" />
-</a>
-<a href="https://git-scm.com/" title="Git">
-<img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" />
-</a>
+<a href="https://sqlite.org/" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="48" /></a>
+<a href="https://supabase.com/" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" /></a>
+<a href="https://www.cloudflare.com/" title="Cloudflare"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" /></a>
+<a href="https://vercel.com/" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" /></a>
+<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" /></a>
 
 <br/><br/>
 
 <h3>Tools & Design</h3>
 
-<a href="https://github.com/" title="GitHub">
-<img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" />
-</a>
-<a href="https://code.visualstudio.com/" title="Visual Studio Code">
-<img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" />
-</a>
-<a href="https://www.figma.com/" title="Figma">
-<img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" />
-</a>
-<a href="https://www.canva.com/" title="Canva">
-<img src="https://skillicons.dev/icons?i=canva&theme=dark" width="48" />
-</a>
+<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" /></a>
+<a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" /></a>
+<a href="https://www.figma.com/" title="Figma"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" /></a>
+<a href="https://www.canva.com/" title="Canva"><img src="https://skillicons.dev/icons?i=canva&theme=dark" width="48" /></a>
 
 <br/><br/>
 
 <h3>Discord & Minecraft Development</h3>
 
-<a href="https://discord.js.org/" title="Discord.js">
-<img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-</a>
-<a href="https://papermc.io/" title="Paper Minecraft">
-<img src="https://img.shields.io/badge/Paper-Minecraft-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" />
-</a>
-<a href="https://github.com/SkriptLang/Skript" title="Skript">
-<img src="https://img.shields.io/badge/Skript-Minecraft-2E7D32?style=for-the-badge&logo=minecraft&logoColor=white" />
-</a>
+<a href="https://discord.js.org/" title="Discord.js"><img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="https://papermc.io/" title="Paper Minecraft"><img src="https://img.shields.io/badge/Paper-Minecraft-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" /></a>
+<a href="https://github.com/SkriptLang/Skript" title="Skript"><img src="https://img.shields.io/badge/Skript-Minecraft-2E7D32?style=for-the-badge&logo=minecraft&logoColor=white" /></a>
 
 </div>
 
@@ -219,15 +171,19 @@ UI/UX design, branding, graphics and digital experiences.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Orqentra&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" />
+<a href="https://github.com/Orqentra">
+<img src="https://github-stats-extended.vercel.app/api?username=Orqentra&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" />
+</a>
+
+<br/><br/>
+
+<a href="https://gitshine.com/stats/Orqentra">
+<img src="https://gitshine.com/card/Orqentra?theme=dark" width="95%" alt="GitHub Contribution Summary" />
+</a>
 
 <br/><br/>
 
 <img height="165" src="https://streak-stats.demolab.com?user=Orqentra&theme=transparent&hide_border=true&background=0D1117&ring=00D9FF&fire=8B5CF6&currStreakLabel=00D9FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Orqentra&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=8B5CF6&point=FFFFFF&area=true" width="95%" alt="GitHub Contribution Graph" />
 
 </div>
 
