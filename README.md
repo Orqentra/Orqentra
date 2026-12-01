@@ -1,4 +1,4 @@
-````markdown
+
 <div align="center">
 
 # Agniv
@@ -37,71 +37,72 @@ stack:      JavaScript · React · Node.js · Java · Python
 database:   SQLite · Supabase
 tools:      VS Code · Git · GitHub
 status:     turning ideas into working projects
-````
+```
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
-\<br/>
+<br/>
 
-\<h3 align="center">🛠️ Tech Stack\</h3>
+<h3 align="center">🛠️ Tech Stack</h3>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=js,ts,python,java,react,nextjs,astro,nodejs,express,tailwind,sqlite,supabase,git,github,vscode,figma&theme=dark](https://skillicons.dev/icons?i=js,ts,python,java,react,nextjs,astro,nodejs,express,tailwind,sqlite,supabase,git,github,vscode,figma\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,react,nextjs,astro,nodejs,express,tailwind,sqlite,supabase,git,github,vscode,figma&theme=dark" />
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
-\<h3 align="center">📊 GitHub Stats\</h3>
+<h3 align="center">📊 GitHub Stats</h3>
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://streak-stats.demolab.com?user=Orqentra&theme=tokyonight&hide_border=true&background=000000&ring=22D3EE&fire=06B6D4&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=Orqentra\&theme=tokyonight\&hide_border=true\&background=000000\&ring=22D3EE\&fire=06B6D4\&currStreakLabel=22D3EE\&sideLabels=C9D1D9\&currStreakNum=FFFFFF\&sideNums=FFFFFF)" alt="GitHub Streak" />
+<img height="165" src="https://streak-stats.demolab.com?user=Orqentra&theme=tokyonight&hide_border=true&background=000000&ring=22D3EE&fire=06B6D4&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Orqentra&theme=tokyo-night&hide_border=true&bg_color=000000&color=22D3EE&line=06B6D4&point=FFFFFF&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Orqentra\&theme=tokyo-night\&hide_border=true\&bg_color=000000\&color=22D3EE\&line=06B6D4\&point=FFFFFF\&area=true)" alt="Contribution Graph" width="85%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Orqentra&theme=tokyo-night&hide_border=true&bg_color=000000&color=22D3EE&line=06B6D4&point=FFFFFF&area=true" alt="Contribution Graph" width="85%" />
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
-\<h3 align="center">🚀 What I Build\</h3>
+<h3 align="center">🚀 What I Build</h3>
 
-\<div align="center">
+<div align="center">
 
-|   Web Development   |      Discord Development     |
-| :-----------------: | :--------------------------: |
-| Websites & Web Apps |      Custom Discord Bots     |
-|  Dashboards & APIs  | Automation & Community Tools |
+| Web Development | Discord Development |
+|:---:|:---:|
+| Websites & Web Apps | Custom Discord Bots |
+| Dashboards & APIs | Automation & Community Tools |
 
-|  Minecraft Development |       Creative Work      |
-| :--------------------: | :----------------------: |
-| Paper Plugins & Skript |     UI/UX & Branding     |
-|  Custom Game Mechanics | Graphics & Video Editing |
+| Minecraft Development | Creative Work |
+|:---:|:---:|
+| Paper Plugins & Skript | UI/UX & Branding |
+| Custom Game Mechanics | Graphics & Video Editing |
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
-\<div align="center">
+<div align="center">
 
-\<h3>Currently Building\</h3>
+<h3>Currently Building</h3>
 
 **Prime Studios** · **ORQENTRA** · **Agniv Backup**
 
-\<br/>
+<br/>
 
-\<em>"Bots crash. Ideas don't."\</em>
+<em>"Bots crash. Ideas don't."</em>
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
-\<div align="center">
+<div align="center">
 
-\<sub>Always learning. Always building. Always shipping.\</sub>
+<sub>Always learning. Always building. Always shipping.</sub>
 
-\</div>
-\`\`\`
+</div>
