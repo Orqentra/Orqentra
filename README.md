@@ -23,7 +23,9 @@
 
 <div align="center">
 
-<img src="https://lanyard.cnrad.dev/api/1548159076863836255?idleMessage=Building%20something%20awesome&theme=dark&bg=0D1117&animated=true&borderRadius=15px" alt="My Discord Presence" />
+<a href="https://discord.com/users/1548159076863836255">
+<img src="https://lanyard.cnrad.dev/api/1548159076863836255?theme=dark&bg=0D1117&borderRadius=15px&idleMessage=Building%20something%20awesome&showDisplayName=true" alt="Discord Presence" />
+</a>
 
 </div>
 
@@ -41,6 +43,7 @@
 name:       Agniv
 role:       Developer & Entrepreneur
 agency:     Prime Studios
+
 projects:
   - ORQENTRA
   - Agniv Backup
@@ -66,21 +69,39 @@ currently:  building, learning, shipping
 
 <br/>
 
-<h2 align="center">⚡ Tech Arsenal</h2>
+<h2 align="center">⚡ Tech Stack</h2>
 
 <div align="center">
 
-### Languages
+<h3>Languages</h3>
 
 <img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css&theme=dark" />
 
-### Frameworks & Development
+<br/><br/>
+
+<h3>Frameworks & Libraries</h3>
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,astro,nodejs,express,tailwind&theme=dark" />
 
-### Databases & Tools
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=sqlite,supabase,git,github,vscode,figma,canva&theme=dark" />
+<h3>Databases & Cloud</h3>
+
+<img src="https://skillicons.dev/icons?i=sqlite,supabase,cloudflare,vercel,git&theme=dark" />
+
+<br/><br/>
+
+<h3>Tools & Design</h3>
+
+<img src="https://skillicons.dev/icons?i=github,vscode,figma,canva&theme=dark" />
+
+<br/><br/>
+
+<h3>Discord & Minecraft</h3>
+
+<img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+<img src="https://img.shields.io/badge/Paper-Minecraft-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" />
+<img src="https://img.shields.io/badge/Skript-Minecraft-2E7D32?style=for-the-badge&logo=minecraft&logoColor=white" />
 
 </div>
 
@@ -129,17 +150,19 @@ UI/UX design, branding, graphics and digital experiences.
 
 <br/>
 
-<h2 align="center">📊 GitHub Analytics</h2>
+<h2 align="center">📈 GitHub Analytics</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Orqentra&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Orqentra&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" />
+
+<br/><br/>
 
 <img height="165" src="https://streak-stats.demolab.com?user=Orqentra&theme=transparent&hide_border=true&background=0D1117&ring=00D9FF&fire=8B5CF6&currStreakLabel=00D9FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Orqentra&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=8B5CF6&point=FFFFFF&area=true" width="95%" alt="Contribution Graph" />
+<img src="https://github-act-graph.rodriaum.com/graph?username=Orqentra&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=8B5CF6&point=FFFFFF&area=true" width="95%" alt="GitHub Contribution Graph" />
 
 </div>
 
@@ -153,21 +176,21 @@ UI/UX design, branding, graphics and digital experiences.
 <tr>
 <td align="center">
 
-**ORQENTRA**
+### ORQENTRA
 
 Digital technology studio
 
 </td>
 <td align="center">
 
-**Agniv Backup**
+### Agniv Backup
 
 Discord backup & template bot
 
 </td>
 <td align="center">
 
-**Prime Studios**
+### Prime Studios
 
 Creative & development agency
 
@@ -179,13 +202,13 @@ Creative & development agency
 
 <br/>
 
-<div align="center">
+<h2 align="center">🤝 Let's Connect</h2>
 
-<h2>🤝 Let's Connect</h2>
+<div align="center">
 
 Have an idea, project, or something interesting to build?
 
-<br/>
+<br/><br/>
 
 <a href="https://discord.gg/5Yfnk6HrgJ">
 <img src="https://img.shields.io/badge/Let's_Build_Something-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
