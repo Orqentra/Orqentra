@@ -5,21 +5,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=700&lines=Discord+Bot+Developer;Full-Stack+Web+Developer;Minecraft+Plugin+Developer;Founder+%40+Prime+Studios;Building+ORQENTRA+%26+Agniv+Backup" alt="Typing SVG" />
 
-<br/>
-
-<a href="https://github.com/Orqentra">
-<img src="https://img.shields.io/badge/GitHub-ORQENTRA-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
-</a>
-<a href="https://discord.gg/5Yfnk6HrgJ">
-<img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117" />
-</a>
-<a href="mailto:orqentrahq@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" />
-</a>
-
-</div>
-
-<br/>
 
 <div align="center">
 
@@ -202,7 +187,21 @@ Have an idea, project, or something interesting to build?
 </a>
 
 <br/><br/>
+<br/>
 
+<a href="https://github.com/Orqentra">
+<img src="https://img.shields.io/badge/GitHub-ORQENTRA-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
+</a>
+<a href="https://discord.gg/5Yfnk6HrgJ">
+<img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117" />
+</a>
+<a href="mailto:orqentrahq@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" />
+</a>
+
+</div>
+
+<br/>
 <em>"Turning ideas into things that actually work."</em>
 
 <br/><br/>
