@@ -30,9 +30,10 @@ role:       Developer & Entrepreneur
 agency:     Prime Studios
 
 projects:
-  - ORQENTRA
-  - Agniv Backup
+  - Agni (bot)
+  - Agniv Backup (bot)
   - Prime Studios
+  - Obsidianite (minecraft plugin)
 
 specialties:
   - Web Development
